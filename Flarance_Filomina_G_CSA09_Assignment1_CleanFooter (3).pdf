@@ -1,0 +1,1684 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 9
+/Kids [ 4 0 R 12 0 R 15 0 R 18 0 R 21 0 R 24 0 R 27 0 R 30 0 R 33 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 6497
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (CSA09 \226 Assignment 1 | Flarance filomina G | 192524347) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 765.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL 146.6297 0 Td (SIMATS ENGINEERING) Tj T* -146.6297 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 733.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL 102.7187 0 Td (PROGRAMMING IN JAVA \(CSA09\)) Tj T* -102.7187 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 701.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL 149.9277 0 Td (ASSIGNMENT 1 \226 CO1) Tj T* -149.9277 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 647.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 27 Tm /F2 17 Tf 22 TL 66.34717 0 Td (OBJECT-ORIENTED SYSTEM DESIGN AND) Tj T* 97.767 0 Td (IMPLEMENTATION) Tj T* -164.1142 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 627.7008 cm
+Q
+q
+1 0 0 1 80.7874 502.9764 cm
+q
+.917647 .941176 .964706 rg
+n 0 124.7244 136.063 -124.7244 re f*
+0 0 0 rg
+BT /F1 9 Tf 12 TL ET
+BT 1 0 0 1 7 106.1339 Tm (Student Name) Tj T* ET
+BT 1 0 0 1 143.063 106.1339 Tm (Flarance filomina G) Tj T* ET
+BT 1 0 0 1 7 74.95276 Tm (Register Number) Tj T* ET
+BT 1 0 0 1 143.063 74.95276 Tm (192524347) Tj T* ET
+BT 1 0 0 1 7 43.77165 Tm (Submission Date) Tj T* ET
+BT 1 0 0 1 143.063 43.77165 Tm (23/12/2026) Tj T* ET
+BT 1 0 0 1 7 12.59055 Tm (GitHub Repository Link) Tj T* ET
+BT 1 0 0 1 143.063 12.59055 Tm (Not included as requested) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.5 w
+n 0 124.7244 m 433.7008 124.7244 l S
+n 0 0 m 433.7008 0 l S
+n 0 0 m 0 124.7244 l S
+n 433.7008 0 m 433.7008 124.7244 l S
+n 0 93.54331 m 433.7008 93.54331 l S
+n 0 62.3622 m 433.7008 62.3622 l S
+n 0 31.1811 m 433.7008 31.1811 l S
+n 136.063 0 m 136.063 124.7244 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 490.9764 cm
+Q
+q
+1 0 0 1 57.02362 448.9764 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F2 9 Tf 0 0 0 rg (Assignment Scenario:) Tj /F1 9 Tf ( Community Health-Centre Appointment and Queue Management System. The system registers) Tj T* (walk-in and appointment patients, allocates tokens, manages doctor schedules, applies priority rules, calculates bills and) Tj T* (produces a daily summary.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 430.9764 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F2 9 Tf 0 0 0 rg (Course Outcome:) Tj /F1 9 Tf ( CO1 \226 Java fundamentals and object-oriented programming. ) Tj /F2 9 Tf (Total Marks:) Tj /F1 9 Tf ( 50. ) Tj /F2 9 Tf (Mode:) Tj /F1 9 Tf ( Individual.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 400.9764 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F2 9 Tf 0 0 0 rg (Note:) Tj /F1 9 Tf ( The answers below provide a design and illustrative implementation. The student should compile, execute and) Tj T* (verify the programs, then add genuine output screenshots and test evidence to the repository before submission.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 375.9764 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Q1 \226 Analyse the Problem and Identify Objects \(4 Marks\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 356.9764 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (1. Inputs and outputs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 326.9764 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (\177 Inputs: patient ID, name, age, patient category, emergency status, doctor ID, specialisation, appointment date/time,) Tj T* (consultation fee and payment details.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 308.9764 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL -0.04271 Tw (\177 Outputs: registration confirmation, appointment slot, unique token, queue order, bill, payment status and daily summary.) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 57.02362 289.9764 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (2. Candidate classes and responsibilities) Tj T* ET
+Q
+Q
+q
+1 0 0 1 77.95276 160.9764 cm
+q
+.862745 .901961 .945098 rg
+n 0 126 439.3701 -18 re f*
+0 0 0 rg
+BT /F2 7.5 Tf 12 TL ET
+BT 1 0 0 1 6 115.5 Tm (Class / entity) Tj T* ET
+BT 1 0 0 1 96.70866 115.5 Tm (Attributes \(data\)) Tj T* ET
+BT 1 0 0 1 280.9606 115.5 Tm (Operations \(behaviour\)) Tj T* ET
+BT /F1 7.5 Tf 12 TL ET
+BT 1 0 0 1 6 97.5 Tm (Patient) Tj T* ET
+BT 1 0 0 1 96.70866 97.5 Tm (patientId, name, age) Tj T* ET
+BT 1 0 0 1 280.9606 97.5 Tm (validateDetails\(\), getDetails\(\)) Tj T* ET
+BT 1 0 0 1 6 79.5 Tm (Doctor) Tj T* ET
+BT 1 0 0 1 96.70866 79.5 Tm (doctorId, name, specialisation, fee, slots) Tj T* ET
+BT 1 0 0 1 280.9606 79.5 Tm (isSlotAvailable\(\), reserveSlot\(\)) Tj T* ET
+BT 1 0 0 1 6 61.5 Tm (Appointment) Tj T* ET
+BT 1 0 0 1 96.70866 61.5 Tm (appointmentId, patient, doctor, dateTime, status) Tj T* ET
+BT 1 0 0 1 280.9606 61.5 Tm (confirm\(\), cancel\(\)) Tj T* ET
+BT 1 0 0 1 6 43.5 Tm (Bill) Tj T* ET
+BT 1 0 0 1 96.70866 43.5 Tm (billId, amount, discount, paid) Tj T* ET
+BT 1 0 0 1 280.9606 43.5 Tm (calculateTotal\(\), markPaid\(\)) Tj T* ET
+BT 1 0 0 1 6 25.5 Tm (QueueManager) Tj T* ET
+BT 1 0 0 1 96.70866 25.5 Tm (waitingPatients, nextToken) Tj T* ET
+BT 1 0 0 1 280.9606 25.5 Tm (addPatient\(\), getNextPatient\(\)) Tj T* ET
+BT 1 0 0 1 6 7.5 Tm (HealthCentre) Tj T* ET
+BT 1 0 0 1 96.70866 7.5 Tm (patients, doctors, appointments) Tj T* ET
+BT 1 0 0 1 280.9606 7.5 Tm (registerPatient\(\), allocateAppointment\(\), dailySummary\(\)) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 126 m 439.3701 126 l S
+n 0 0 m 439.3701 0 l S
+n 0 0 m 0 126 l S
+n 439.3701 0 m 439.3701 126 l S
+n 0 108 m 439.3701 108 l S
+n 0 90 m 439.3701 90 l S
+n 0 72 m 439.3701 72 l S
+n 0 54 m 439.3701 54 l S
+n 0 36 m 439.3701 36 l S
+n 0 18 m 439.3701 18 l S
+n 90.70866 0 m 90.70866 126 l S
+n 274.9606 0 m 274.9606 126 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 141.9764 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (3. Business rules and assumptions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 123.9764 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL -0.058583 Tw (\177 Every patient has a non-blank unique patient ID. Every issued token is unique within a centre branch and operating day.) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 57.02362 105.9764 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (\177 A doctor cannot have two confirmed appointments in the same time slot. Cancelled appointments release their slots.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 75.97638 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (\177 Emergency patients are served before non-emergency patients. Among non-emergency patients, appointment patients) Tj T* (are served before walk-ins; arrival order breaks ties.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 17 re
+f*
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-BoldOblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /ZapfDingbats
+/Name /F5
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/Contents 13 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 14 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+13 0 obj
+<<
+/Length 6472
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (CSA09 \226 Assignment 1 | Flarance filomina G | 192524347) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 763.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (\177 Senior citizens receive a priority score above ordinary patients but below emergency cases. The exact score is) Tj T* (configurable.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 745.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (\177 Only valid, non-negative fees are accepted. A bill is generated from the doctor's fee and any applicable subsidy.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 703.7008 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F2 9 Tf 0 0 0 rg (Justification:) Tj /F1 9 Tf ( Patient, Doctor, Appointment and Bill represent independent real-world entities with their own data and) Tj T* (rules. QueueManager owns queue ordering, while HealthCentre coordinates the complete workflow. Attributes describe) Tj T* (state; methods perform operations on that state.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 678.7008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Q2 \226 Select Data Types and Represent the Data \(4 Marks\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 660.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Java data types are selected to match the range and meaning of each value.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 77.95276 529.7008 cm
+q
+.862745 .901961 .945098 rg
+n 0 126 439.3701 -18 re f*
+0 0 0 rg
+BT /F2 8 Tf 12 TL ET
+BT 1 0 0 1 6 115 Tm (Information) Tj T* ET
+BT 1 0 0 1 142.063 115 Tm (Java type) Tj T* ET
+BT 1 0 0 1 255.4488 115 Tm (Reason) Tj T* ET
+BT /F1 8 Tf 12 TL ET
+BT 1 0 0 1 6 97 Tm (Patient ID) Tj T* ET
+BT 1 0 0 1 142.063 97 Tm (String) Tj T* ET
+BT 1 0 0 1 255.4488 97 Tm (May contain letters and leading zeroes.) Tj T* ET
+BT 1 0 0 1 6 79 Tm (Age) Tj T* ET
+BT 1 0 0 1 142.063 79 Tm (int) Tj T* ET
+BT 1 0 0 1 255.4488 79 Tm (Whole number of years; validate a sensible range.) Tj T* ET
+BT 1 0 0 1 6 61 Tm (Appointment date/time) Tj T* ET
+BT 1 0 0 1 142.063 61 Tm (LocalDateTime) Tj T* ET
+BT 1 0 0 1 255.4488 61 Tm (Represents date and time without storing it as text.) Tj T* ET
+BT 1 0 0 1 6 43 Tm (Token number) Tj T* ET
+BT 1 0 0 1 142.063 43 Tm (int) Tj T* ET
+BT 1 0 0 1 255.4488 43 Tm (Sequential whole-number identifier.) Tj T* ET
+BT 1 0 0 1 6 25 Tm (Consultation fee) Tj T* ET
+BT 1 0 0 1 142.063 25 Tm (BigDecimal) Tj T* ET
+BT 1 0 0 1 255.4488 25 Tm (Avoids binary floating-point currency errors.) Tj T* ET
+BT 1 0 0 1 6 7 Tm (Payment status) Tj T* ET
+BT 1 0 0 1 142.063 7 Tm (enum PaymentStatus) Tj T* ET
+BT 1 0 0 1 255.4488 7 Tm (Restricts values to defined states.) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.4 w
+n 0 126 m 439.3701 126 l S
+n 0 0 m 439.3701 0 l S
+n 0 0 m 0 126 l S
+n 439.3701 0 m 439.3701 126 l S
+n 0 108 m 439.3701 108 l S
+n 0 90 m 439.3701 90 l S
+n 0 72 m 439.3701 72 l S
+n 0 54 m 439.3701 54 l S
+n 0 36 m 439.3701 36 l S
+n 0 18 m 439.3701 18 l S
+n 136.063 0 m 136.063 126 l S
+n 249.4488 0 m 249.4488 126 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 510.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Array / jagged-array representation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 398.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 6 100.8 Tm /F4 7.2 Tf 9 TL (Doctor slots \(true = available\):) Tj T* (boolean[][] slots = {) Tj T* (    {true, false, true},   // Doctor D01: slots 0, 1, 2) Tj T* (    {true, true},          // Doctor D02: slots 0, 1) Tj T* (    {false, true, true}    // Doctor D03: slots 0, 1, 2) Tj T* (};) Tj T*  T* (String[][] waitingLists = {) Tj T* (    {"P101", "P105"},) Tj T* (    {"P102"},) Tj T* (    {"P103", "P104", "P106"}) Tj T* (};) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 368.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (Each outer-array index identifies a doctor; the inner array stores that doctor's slots or waiting patient IDs. A jagged array) Tj T* (is suitable because doctors may have different numbers of slots.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 349.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Validation, conversion and risks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 319.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (\177 Trim and reject blank patient IDs; parse age using Integer.parseInt\(\) inside a NumberFormatException handler; reject) Tj T* (ages outside the chosen range.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 289.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (\177 Parse appointment text using LocalDateTime.parse\(\) with a defined input format. Validate that the requested time is in) Tj T* (the future and belongs to the doctor's schedule.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 259.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (\177 Construct fees using new BigDecimal\("500.00"\), not new BigDecimal\(500.00\). Reject negative values and apply an) Tj T* (explicit rounding policy.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 229.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (\177 Risk: int token counters can overflow after Integer.MAX_VALUE. Use long or reset the sequence safely by branch and) Tj T* (business date. Floating-point double can also introduce currency rounding errors.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 199.7008 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F2 9 Tf 0 0 0 rg (Sample representation:) Tj /F1 9 Tf ( Patient P101, age 67, appointment 2026-12-29 10:00, token 21, fee ) Tj /F5 9 Tf 12 TL (n) Tj /F1 9 Tf 12 TL (500.00, payment status) Tj T* (UNPAID.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 174.7008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Q3 \226 Develop the Decision and Iteration Logic \(4 Marks\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 155.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (A. Pseudocode: allocate the next available appointment slot) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 61.70079 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 6 82.8 Tm /F4 7.2 Tf 9 TL (ALGORITHM AllocateAppointment\(patient, doctor, requestedDate\)) Tj T* (BEGIN) Tj T* (    IF patient is invalid OR doctor is invalid THEN) Tj T* (        RETURN "Invalid patient or doctor") Tj T* (    END IF) Tj T*  T* (    FOR each slot in doctor.schedule DO) Tj T* (        IF slot.date = requestedDate AND slot.isAvailable = TRUE THEN) Tj T* (            slot.isAvailable <- FALSE) Tj T* (            CREATE appointment for patient and doctor) Tj T* ET
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 17 re
+f*
+Q
+
+
+endstream
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/Contents 16 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 17 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 4066
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (CSA09 \226 Assignment 1 | Flarance filomina G | 192524347) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 3) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 733.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 6 46.8 Tm /F4 7.2 Tf 9 TL (            RETURN appointment) Tj T* (        END IF) Tj T* (    END FOR) Tj T*  T* (    RETURN "No slot available; add patient to waiting list") Tj T* (END) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 714.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (B. Pseudocode: select the next patient from the waiting queue) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 413.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 6 289.8 Tm /F4 7.2 Tf 9 TL (ALGORITHM SelectNextPatient\(queue\)) Tj T* (BEGIN) Tj T* (    IF queue is empty THEN) Tj T* (        RETURN "No patient waiting") Tj T* (    END IF) Tj T*  T* (    bestPatient <- NULL) Tj T* (    bestPriority <- -1) Tj T*  T* (    FOR each patient in queue DO) Tj T* (        IF patient is invalid THEN) Tj T* (            CONTINUE) Tj T* (        END IF) Tj T*  T* (        priority <- patient.calculatePriority\(\)) Tj T*  T* (        IF patient.emergency = TRUE THEN) Tj T* (            priority <- priority + EMERGENCY_BONUS) Tj T* (        END IF) Tj T*  T* (        IF priority > bestPriority THEN) Tj T* (            bestPriority <- priority) Tj T* (            bestPatient <- patient) Tj T* (        END IF) Tj T* (    END FOR) Tj T*  T* (    IF bestPatient = NULL THEN) Tj T* (        RETURN "No eligible patient") Tj T* (    END IF) Tj T*  T* (    REMOVE bestPatient from queue) Tj T* (    RETURN bestPatient) Tj T* (END) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 394.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Control statements) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 340.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 39 Tm /F1 9 Tf 12 TL (if\226else selects between conditions such as available/unavailable. switch is useful for a fixed set of patient or payment) Tj T* (statuses. A loop checks every schedule slot or queued patient and must have a finite collection or a condition that) Tj T* (eventually becomes false. break exits a loop early when a match is found; continue skips an invalid entry; return ends a) Tj T* (method and sends its result to the caller. If no slot exists, the patient is placed on a waiting list or offered another time.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 315.7008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Q4 \226 Design Classes, Objects and Constructors \(4 Marks\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 285.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (The four core classes are Patient, Doctor, Appointment and Bill. Appointment connects one patient with one doctor at a) Tj T* (particular time. Bill is associated with a consultation/appointment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 55.70079 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 6 217.8 Tm /F4 7.2 Tf 9 TL (class Patient {) Tj T* (    private final String patientId;) Tj T* (    private String name;) Tj T* (    private int age;) Tj T*  T* (    Patient\(String patientId, String name, int age\) {) Tj T* (        if \(patientId == null || patientId.isBlank\(\)\)) Tj T* (            throw new IllegalArgumentException\("Patient ID required"\);) Tj T* (        if \(age < 0 || age > 120\)) Tj T* (            throw new IllegalArgumentException\("Invalid age"\);) Tj T* (        this.patientId = patientId;) Tj T* (        this.name = name;) Tj T* (        this.age = age;) Tj T* (    }) Tj T*  T* (    Patient\(String patientId, String name\) {) Tj T* (        this\(patientId, name, 0\); // constructor overloading) Tj T* (    }) Tj T* (    public int getAge\(\) { return age; }) Tj T* (    public String getPatientId\(\) { return patientId; }) Tj T* (}) Tj T*  T* (class Doctor {) Tj T* (    private final String doctorId;) Tj T* (    private final String specialisation;) Tj T* ET
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 17 re
+f*
+Q
+
+
+endstream
+endobj
+17 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+18 0 obj
+<<
+/Contents 19 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 20 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+19 0 obj
+<<
+/Length 5146
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (CSA09 \226 Assignment 1 | Flarance filomina G | 192524347) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 4) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 499.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 6 280.8 Tm /F4 7.2 Tf 9 TL (    private final BigDecimal fee;) Tj T* (    Doctor\(String id, String speciality, BigDecimal fee\) {) Tj T* (        if \(fee == null || fee.signum\(\) < 0\)) Tj T* (            throw new IllegalArgumentException\("Invalid fee"\);) Tj T* (        this.doctorId = id;) Tj T* (        this.specialisation = speciality;) Tj T* (        this.fee = fee;) Tj T* (    }) Tj T* (}) Tj T*  T* (class Appointment {) Tj T* (    private final Patient patient;) Tj T* (    private final Doctor doctor;) Tj T* (    private final LocalDateTime dateTime;) Tj T* (    Appointment\(Patient p, Doctor d, LocalDateTime time\) {) Tj T* (        this.patient = Objects.requireNonNull\(p\);) Tj T* (        this.doctor = Objects.requireNonNull\(d\);) Tj T* (        this.dateTime = Objects.requireNonNull\(time\);) Tj T* (    }) Tj T* (}) Tj T*  T* (class Bill {) Tj T* (    private final String billId;) Tj T* (    private final BigDecimal amount;) Tj T* (    private boolean paid;) Tj T* (    Bill\(String id, BigDecimal amount\) {) Tj T* (        if \(amount == null || amount.signum\(\) < 0\)) Tj T* (            throw new IllegalArgumentException\("Invalid amount"\);) Tj T* (        this.billId = id;) Tj T* (        this.amount = amount;) Tj T* (    }) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 433.7008 cm
+q
+BT 1 0 0 1 0 51 Tm 12 TL /F1 9 Tf 0 0 0 rg (The constructors initialise required fields. The keyword this distinguishes instance fields from parameters and this\(...\)) Tj T* (calls another constructor in the same class. super\(...\) invokes a parent constructor when inheritance is used; it is not) Tj T* (required in these four independent classes. Objects can be created as: ) Tj /F4 9 Tf (Patient p = new Patient\("P101",) Tj T* ("Anu", 67\);) Tj /F1 9 Tf ( and ) Tj /F4 9 Tf (Doctor d = new Doctor\("D01", "General", new BigDecimal\("500.00"\)\);) Tj /F1 9 Tf (. Private) Tj T* (fields, validation and immutable identifiers prevent invalid object states.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 408.7008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Q5 \226 Apply Static Members and Object Life Cycle \(4 Marks\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 378.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (A token sequence and a registered-patient count may be class-level information when they are shared by one centre) Tj T* (branch.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 247.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 6 118.8 Tm /F4 7.2 Tf 9 TL (class TokenCounter {) Tj T* (    private static long nextToken = 1;) Tj T* (    private static int registeredPatients = 0;) Tj T*  T* (    public static synchronized long issueToken\(\) {) Tj T* (        return nextToken++;) Tj T* (    }) Tj T* (    public static synchronized void patientRegistered\(\) {) Tj T* (        registeredPatients++;) Tj T* (    }) Tj T* (    public static int getRegisteredPatients\(\) {) Tj T* (        return registeredPatients;) Tj T* (    }) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 193.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 39 Tm /F1 9 Tf 12 TL (Static fields are shared by all instances of the class; static methods can be called using the class name. Synchronisation) Tj T* (protects increments when multiple threads issue tokens concurrently. However, one global static counter is unsuitable) Tj T* (when two branches operate simultaneously: their token sequences and patient counts must be independent. A better) Tj T* -0.083592 Tw (design stores a TokenCounter instance inside each CentreBranch, or uses a map keyed by branch ID and business date.) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 57.02362 151.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 27 Tm /F1 9 Tf 12 TL (An object is created with new and accessed through references. Multiple references may point to the same object. When) Tj T* (no reachable reference remains, the object becomes eligible for garbage collection; collection timing is controlled by the) Tj T* (JVM and is not guaranteed immediately. Setting a reference to null does not directly destroy the object.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 126.7008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Q6 \226 Build an Inheritance Hierarchy \(4 Marks\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 96.70079 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (A common Patient base class can hold patientId, name and age. Three specialised classes add category-specific) Tj T* (behaviour.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 55.70079 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 6 28.8 Tm /F4 7.2 Tf 9 TL (                 Patient) Tj T* (              /     |      \\\\) Tj T* (       WalkInPatient AppointmentPatient EmergencyPatient) Tj T* (       arrivalTime   appointmentId     emergencyLevel) Tj T* ET
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 17 re
+f*
+Q
+
+
+endstream
+endobj
+20 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+21 0 obj
+<<
+/Contents 22 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 23 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+22 0 obj
+<<
+/Length 4570
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (CSA09 \226 Assignment 1 | Flarance filomina G | 192524347) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 5) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 778.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 6 1.8 Tm /F4 7.2 Tf 9 TL (       queueNo       bookedTime        triageNote) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 421.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 6 343.8 Tm /F4 7.2 Tf 9 TL (class Patient {) Tj T* (    protected String patientId;) Tj T* (    protected String name;) Tj T* (    protected int age;) Tj T*  T* (    Patient\(String id, String name, int age\) {) Tj T* (        this.patientId = id;) Tj T* (        this.name = name;) Tj T* (        this.age = age;) Tj T* (    }) Tj T* (    public int calculatePriority\(\) { return age >= 60 ? 20 : 10; }) Tj T* (}) Tj T*  T* (class WalkInPatient extends Patient {) Tj T* (    WalkInPatient\(String id, String name, int age\) {) Tj T* (        super\(id, name, age\);) Tj T* (    }) Tj T* (    @Override public int calculatePriority\(\) {) Tj T* (        return super.calculatePriority\(\);) Tj T* (    }) Tj T* (}) Tj T*  T* (class AppointmentPatient extends Patient {) Tj T* (    AppointmentPatient\(String id, String name, int age\) {) Tj T* (        super\(id, name, age\);) Tj T* (    }) Tj T* (    @Override public int calculatePriority\(\) {) Tj T* (        return super.calculatePriority\(\) + 10;) Tj T* (    }) Tj T* (}) Tj T*  T* (class EmergencyPatient extends Patient {) Tj T* (    EmergencyPatient\(String id, String name, int age\) {) Tj T* (        super\(id, name, age\);) Tj T* (    }) Tj T* (    @Override public int calculatePriority\(\) {) Tj T* (        return 100;) Tj T* (    }) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 355.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 51 Tm /F1 9 Tf 12 TL (When a subclass object is created, the superclass constructor executes first through super\(...\), then the subclass) Tj T* (constructor body executes. Inheritance is appropriate when all three categories are patients and share identity/details.) Tj T* (Composition is better for changeable category labels or independent priority policies: a Patient can contain a) Tj T* (PriorityPolicy object. If patients may change category during their lifecycle, composition avoids repeatedly changing their) Tj T* (class.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 330.7008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Q7 \226 Override Behaviour and Use Polymorphism \(4 Marks\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 154.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 6 163.8 Tm /F4 7.2 Tf 9 TL (class PriorityDemo {) Tj T* (    static int calculatePriority\(Patient p\) { // overload 1) Tj T* (        return p.calculatePriority\(\);) Tj T* (    }) Tj T* (    static int calculatePriority\(Patient p, int waitingMinutes\) { // overload 2) Tj T* (        return p.calculatePriority\(\) + waitingMinutes / 10;) Tj T* (    }) Tj T*  T* (    public static void main\(String[] args\) {) Tj T* (        Patient[] patients = {) Tj T* (            new WalkInPatient\("P1", "A", 30\),) Tj T* (            new AppointmentPatient\("P2", "B", 40\),) Tj T* (            new EmergencyPatient\("P3", "C", 50\)) Tj T* (        };) Tj T* (        for \(Patient p : patients\) {) Tj T* (            System.out.println\(calculatePriority\(p\)\);) Tj T* (        }) Tj T* (    }) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 112.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 27 Tm /F1 9 Tf 12 TL (Overloading is compile-time polymorphism: the compiler chooses a method by its parameter list. Overriding is runtime) Tj T* (polymorphism: the actual object type decides which calculatePriority\(\) implementation runs. For example, when p refers) Tj T* (to an EmergencyPatient, p.calculatePriority\(\) dispatches to EmergencyPatient.calculatePriority\(\) and returns 100.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 58.70079 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 39 Tm /F1 9 Tf 12 TL (@Override asks the compiler to verify that a method correctly overrides a parent method. final prevents a class from) Tj T* (being extended or a method from being overridden \(depending on where it is used\). equals\(\) defines logical equality;) Tj T* (hashCode\(\) must return the same value for objects that are equal, which is important in HashSet and HashMap. Patient) Tj T* (should implement both consistently using a stable unique patient ID.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 17 re
+f*
+Q
+
+
+endstream
+endobj
+23 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+24 0 obj
+<<
+/Contents 25 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 26 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+25 0 obj
+<<
+/Length 4834
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (CSA09 \226 Assignment 1 | Flarance filomina G | 192524347) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 6) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 772.7008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Q8 \226 Introduce Abstraction and Interfaces \(4 Marks\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 434.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 6 325.8 Tm /F4 7.2 Tf 9 TL (abstract class PatientBase {) Tj T* (    protected String patientId;) Tj T* (    protected String name;) Tj T* (    PatientBase\(String id, String name\) {) Tj T* (        this.patientId = id;) Tj T* (        this.name = name;) Tj T* (    }) Tj T* (    abstract int calculatePriority\(\);) Tj T* (}) Tj T*  T* (interface Notifiable {) Tj T* (    void sendNotification\(String message\);) Tj T* (    default void sendReminder\(\) {) Tj T* (        sendNotification\("Appointment reminder"\);) Tj T* (    }) Tj T* (}) Tj T*  T* (interface Payable {) Tj T* (    BigDecimal calculateAmount\(\);) Tj T* (    static boolean isValidAmount\(BigDecimal amount\) {) Tj T* (        return amount != null && amount.signum\(\) >= 0;) Tj T* (    }) Tj T* (}) Tj T*  T* (class AppointmentPatient extends PatientBase) Tj T* (        implements Notifiable, Payable {) Tj T* (    AppointmentPatient\(String id, String name\) {) Tj T* (        super\(id, name\);) Tj T* (    }) Tj T* (    @Override int calculatePriority\(\) { return 30; }) Tj T* (    @Override public void sendNotification\(String message\) {) Tj T* (        System.out.println\("SMS: " + message\);) Tj T* (    }) Tj T* (    @Override public BigDecimal calculateAmount\(\) {) Tj T* (        return new BigDecimal\("500.00"\);) Tj T* (    }) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 368.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 51 Tm /F1 9 Tf 12 TL (PatientBase is abstract because it captures shared patient identity but should not be instantiated directly; each concrete) Tj T* (patient category supplies its priority. Notifiable defines a communication contract and Payable defines a billing contract.) Tj T* (AppointmentPatient implements both, demonstrating multiple interface implementation. The default reminder method) Tj T* (provides reusable behaviour, while the static validation method belongs to the interface and can be called without an) Tj T* (object.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 343.7008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Q9 \226 Apply Encapsulation, Packages and Validation \(6 Marks\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 324.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Package organisation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 275.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 6 37.8 Tm /F4 7.2 Tf 9 TL (src/) Tj T* (  model/       Patient.java, Doctor.java, Appointment.java, Bill.java) Tj T* (  service/     RegistrationService.java, QueueManager.java,) Tj T* (               AppointmentService.java, BillingService.java) Tj T* (  app/         Main.java) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 245.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL -0.03311 Tw (The model package contains domain objects; service contains business operations; app contains the program entry point) Tj T* 0 Tw (and user interaction.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 226.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Access control) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 196.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (\177 Use private for fields and internal helper methods. Expose public constructors and methods only when other packages) Tj T* (need them.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 166.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (\177 Use public classes for types shared across packages. Use package-private members for implementation details shared) Tj T* (only inside one package.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 136.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (\177 Use protected only when a subclass genuinely needs access. Prefer private fields with validated methods rather than) Tj T* (exposing mutable state.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 118.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (\177 Use final for identifiers and references that must not be reassigned.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 99.70079 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Validation examples) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 59.70079 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 6 28.8 Tm /F4 7.2 Tf 9 TL (public void setAge\(int age\) {) Tj T* (    if \(age < 0 || age > 120\)) Tj T* (        throw new IllegalArgumentException\("Age must be 0\226120"\);) Tj T* (    this.age = age;) Tj T* ET
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 17 re
+f*
+Q
+
+
+endstream
+endobj
+26 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+27 0 obj
+<<
+/Contents 28 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 29 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+28 0 obj
+<<
+/Length 4736
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (CSA09 \226 Assignment 1 | Flarance filomina G | 192524347) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 7) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 670.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 6 109.8 Tm /F4 7.2 Tf 9 TL (}) Tj T*  T* (public void setPatientId\(String id\) {) Tj T* (    if \(id == null || id.isBlank\(\)\)) Tj T* (        throw new IllegalArgumentException\("ID cannot be blank"\);) Tj T* (    this.patientId = id.trim\(\);) Tj T* (}) Tj T*  T* (public void updateFee\(BigDecimal fee\) {) Tj T* (    if \(fee == null || fee.signum\(\) < 0\)) Tj T* (        throw new IllegalArgumentException\("Fee cannot be negative"\);) Tj T* (    this.fee = fee;) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 616.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 39 Tm /F1 9 Tf 12 TL (AppointmentService should check whether a doctor already has a confirmed appointment at the requested date/time) Tj T* (before saving a new one. This check and reservation should be performed as one coordinated operation to prevent two) Tj T* (simultaneous requests from taking the same slot. Encapsulation protects object state because callers cannot directly) Tj T* (assign invalid values; every update passes through a validation rule.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 591.7008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Q10 \226 Integrate, Test and Adapt the System \(12 Marks\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 572.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (1. Integrated prototype design) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 518.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 39 Tm /F1 9 Tf 12 TL (The prototype uses Patient, Doctor, Appointment, QueueManager and Bill. Registration validates patient details and) Tj T* (stores the patient. AppointmentService checks a doctor's slot before confirming an appointment. QueueManager orders) Tj T* (waiting patients by priority and arrival order. BillingService calculates the fee and applies an eligible subsidy. The) Tj T* (following compact Java example demonstrates the main workflow and extension points.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 54.70079 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 6 451.8 Tm /F4 7.2 Tf 9 TL (import java.math.BigDecimal;) Tj T* (import java.time.LocalDateTime;) Tj T* (import java.util.*;) Tj T*  T* (enum PatientType { WALK_IN, APPOINTMENT, EMERGENCY }) Tj T* (enum PaymentStatus { UNPAID, PAID }) Tj T*  T* (class Patient {) Tj T* (    final String id, name;) Tj T* (    final int age;) Tj T* (    final PatientType type;) Tj T* (    final boolean subsidyEligible;) Tj T* (    final long arrivalOrder;) Tj T* (    Patient\(String id, String name, int age, PatientType type,) Tj T* (            boolean subsidyEligible, long arrivalOrder\) {) Tj T* (        if \(id == null || id.isBlank\(\) || age < 0 || age > 120\)) Tj T* (            throw new IllegalArgumentException\("Invalid patient"\);) Tj T* (        this.id=id; this.name=name; this.age=age; this.type=type;) Tj T* (        this.subsidyEligible=subsidyEligible; this.arrivalOrder=arrivalOrder;) Tj T* (    }) Tj T* (    int priority\(\) {) Tj T* (        if \(type == PatientType.EMERGENCY\) return 1000;) Tj T* (        if \(age >= 60\) return 300;) Tj T* (        if \(type == PatientType.APPOINTMENT\) return 200;) Tj T* (        return 100;) Tj T* (    }) Tj T* (}) Tj T* (class Doctor {) Tj T* (    final String id, speciality;) Tj T* (    final BigDecimal fee;) Tj T* (    final Set<LocalDateTime> booked = new HashSet<>\(\);) Tj T* (    Doctor\(String id, String speciality, BigDecimal fee\) {) Tj T* (        if \(fee == null || fee.signum\(\)<0\) throw new IllegalArgumentException\(\);) Tj T* (        this.id=id; this.speciality=speciality; this.fee=fee;) Tj T* (    }) Tj T* (    boolean book\(LocalDateTime time\) { return booked.add\(time\); }) Tj T* (}) Tj T* (class Appointment {) Tj T* (    final Patient patient; final Doctor doctor;) Tj T* (    final LocalDateTime time; final boolean teleConsultation;) Tj T* (    Appointment\(Patient p, Doctor d, LocalDateTime t, boolean tele\) {) Tj T* (        patient=p; doctor=d; time=t; teleConsultation=tele;) Tj T* (    }) Tj T* (}) Tj T* (class QueueManager {) Tj T* (    private final List<Patient> waiting = new ArrayList<>\(\);) Tj T* (    void add\(Patient p\) { waiting.add\(p\); }) Tj T* (    Patient next\(\) {) Tj T* (        return waiting.stream\(\).max\() Tj T* (            Comparator.comparingInt\(Patient::priority\)) Tj T* (                .thenComparingLong\(p -> -p.arrivalOrder\)\)) Tj T* ET
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 17 re
+f*
+Q
+
+
+endstream
+endobj
+29 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+30 0 obj
+<<
+/Contents 31 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 32 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+31 0 obj
+<<
+/Length 7102
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (CSA09 \226 Assignment 1 | Flarance filomina G | 192524347) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 8) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 472.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 6 307.8 Tm /F4 7.2 Tf 9 TL (            .orElse\(null\);) Tj T* (    }) Tj T* (    void remove\(Patient p\) { waiting.remove\(p\); }) Tj T* (}) Tj T* (class Bill {) Tj T* (    final BigDecimal amount; final PaymentStatus status;) Tj T* (    Bill\(BigDecimal a, PaymentStatus s\) { amount=a; status=s; }) Tj T* (}) Tj T* (public class HealthCentreApp {) Tj T* (    static Bill makeBill\(Appointment a\) {) Tj T* (        BigDecimal fee = a.doctor.fee;) Tj T* (        if \(a.teleConsultation\) fee = fee.multiply\(new BigDecimal\("0.80"\)\);) Tj T* (        if \(a.patient.subsidyEligible\)) Tj T* (            fee = fee.multiply\(new BigDecimal\("0.50"\)\);) Tj T* (        return new Bill\(fee.setScale\(2, java.math.RoundingMode.HALF_UP\),) Tj T* (                        PaymentStatus.UNPAID\);) Tj T* (    }) Tj T* (    public static void main\(String[] args\) {) Tj T* (        Doctor d = new Doctor\("D01", "General",) Tj T* (                              new BigDecimal\("500.00"\)\);) Tj T* (        Patient p = new Patient\("P101", "Anu", 67,) Tj T* (            PatientType.APPOINTMENT, true, 1\);) Tj T* (        LocalDateTime slot = LocalDateTime.of\(2026,12,29,10,0\);) Tj T* (        if \(!d.book\(slot\)\) {) Tj T* (            System.out.println\("Slot unavailable"\);) Tj T* (            return;) Tj T* (        }) Tj T* (        Appointment a = new Appointment\(p, d, slot, true\);) Tj T* (        Bill bill = makeBill\(a\);) Tj T* (        System.out.println\("Appointment confirmed: " + p.id\);) Tj T* (        System.out.println\("Doctor: " + d.id + ", time: " + slot\);) Tj T* (        System.out.println\("Amount due: Rs." + bill.amount\);) Tj T* (        System.out.println\("Payment: " + bill.status\);) Tj T* (    }) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 418.7008 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg (The code is a single-file teaching prototype. Save it as HealthCentreApp.java, compile with a Java version supporting the) Tj T* (APIs used \(Java 11 or later\), and run with ) Tj /F4 9 Tf (javac HealthCentreApp.java) Tj /F1 9 Tf ( followed by ) Tj /F4 9 Tf (java HealthCentreApp) Tj /F1 9 Tf (.) Tj T* (For a production system, move each public class to its own file and package, persist records in a database, and make) Tj T* (slot booking transactional.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 399.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (2. Test plan) Tj T* ET
+Q
+Q
+q
+1 0 0 1 77.95276 234.7008 cm
+q
+.862745 .901961 .945098 rg
+n 0 162 439.3701 -18 re f*
+0 0 0 rg
+BT /F2 7 Tf 12 TL ET
+BT 1 0 0 1 6 152 Tm (Test) Tj T* ET
+BT 1 0 0 1 57.02362 152 Tm (Input / condition) Tj T* ET
+BT 1 0 0 1 176.0787 152 Tm (Expected result) Tj T* ET
+BT 1 0 0 1 320.6457 152 Tm (Prototype expectation) Tj T* ET
+BT /F1 7 Tf 12 TL ET
+BT 1 0 0 1 6 134 Tm (T1 Normal) Tj T* ET
+BT 1 0 0 1 57.02362 134 Tm (Valid appointment; free slot) Tj T* ET
+BT 1 0 0 1 176.0787 134 Tm (Appointment confirmed; bill generated) Tj T* ET
+BT 1 0 0 1 320.6457 134 Tm (Confirmed; ) Tj /F5 7 Tf 12 TL (n) Tj /F1 7 Tf 12 TL (200.00 after tele and subsidy) Tj T* ET
+BT 1 0 0 1 6 116 Tm (T2 Duplicate slot) Tj T* ET
+BT 1 0 0 1 57.02362 116 Tm (Book same doctor/time twice) Tj T* ET
+BT 1 0 0 1 176.0787 116 Tm (Second booking rejected) Tj T* ET
+BT 1 0 0 1 320.6457 116 Tm (book\(\) returns false) Tj T* ET
+BT 1 0 0 1 6 98 Tm (T3 Invalid age) Tj T* ET
+BT 1 0 0 1 57.02362 98 Tm (Age = -1) Tj T* ET
+BT 1 0 0 1 176.0787 98 Tm (Reject patient) Tj T* ET
+BT 1 0 0 1 320.6457 98 Tm (IllegalArgumentException) Tj T* ET
+BT 1 0 0 1 6 80 Tm (T4 Blank ID) Tj T* ET
+BT 1 0 0 1 57.02362 80 Tm (ID = spaces) Tj T* ET
+BT 1 0 0 1 176.0787 80 Tm (Reject patient) Tj T* ET
+BT 1 0 0 1 320.6457 80 Tm (IllegalArgumentException) Tj T* ET
+BT 1 0 0 1 6 62 Tm (T5 Emergency) Tj T* ET
+BT 1 0 0 1 57.02362 62 Tm (Emergency and ordinary patient waiting) Tj T* ET
+BT 1 0 0 1 176.0787 62 Tm (Emergency selected first) Tj T* ET
+BT 1 0 0 1 320.6457 62 Tm (Priority 1000) Tj T* ET
+BT 1 0 0 1 6 44 Tm (T6 No slot) Tj T* ET
+BT 1 0 0 1 57.02362 44 Tm (Requested slot already booked) Tj T* ET
+BT 1 0 0 1 176.0787 44 Tm (No appointment; offer queue/other slot) Tj T* ET
+BT 1 0 0 1 320.6457 44 Tm (Slot unavailable) Tj T* ET
+BT 1 0 0 1 6 26 Tm (T7 Negative fee) Tj T* ET
+BT 1 0 0 1 57.02362 26 Tm (Fee = -50) Tj T* ET
+BT 1 0 0 1 176.0787 26 Tm (Reject doctor/fee) Tj T* ET
+BT 1 0 0 1 320.6457 26 Tm (IllegalArgumentException) Tj T* ET
+BT 1 0 0 1 6 8 Tm (T8 Subsidy) Tj T* ET
+BT 1 0 0 1 57.02362 8 Tm (Eligible patient, ) Tj /F5 7 Tf 12 TL (n) Tj /F1 7 Tf 12 TL (500 fee) Tj T* ET
+BT 1 0 0 1 176.0787 8 Tm (Apply 50% subsidy) Tj T* ET
+BT 1 0 0 1 320.6457 8 Tm /F5 7 Tf 12 TL (n) Tj /F1 7 Tf 12 TL (250.00 \(before tele discount\)) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.35 w
+n 0 162 m 439.3701 162 l S
+n 0 0 m 439.3701 0 l S
+n 0 0 m 0 162 l S
+n 439.3701 0 m 439.3701 162 l S
+n 0 144 m 439.3701 144 l S
+n 0 126 m 439.3701 126 l S
+n 0 108 m 439.3701 108 l S
+n 0 90 m 439.3701 90 l S
+n 0 72 m 439.3701 72 l S
+n 0 54 m 439.3701 54 l S
+n 0 36 m 439.3701 36 l S
+n 0 18 m 439.3701 18 l S
+n 51.02362 0 m 51.02362 162 l S
+n 170.0787 0 m 170.0787 162 l S
+n 314.6457 0 m 314.6457 162 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 204.7008 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F2 9 Tf 0 0 0 rg (Note:) Tj /F1 9 Tf ( These are expected outcomes derived from the stated logic, not claimed execution results. Replace the prototype) Tj T* (expectation column with actual observed results after compiling and running each test.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 185.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (3. New requirement impact analysis) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 143.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 27 Tm /F1 9 Tf 12 TL (Tele-consultation and subsidised fees are new policies. Tele-consultation changes appointment mode and may have a) Tj T* (different fee rule. Subsidy eligibility changes the bill amount but should not change the patient's identity or the doctor's) Tj T* (schedule.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 113.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (\177 Appointment: add a consultationMode value \(IN_PERSON or TELE\). A boolean is sufficient for a small demonstration,) Tj T* (but an enum is clearer and extensible.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 83.70079 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (\177 BillingService: calculate tele-consultation discount and subsidy using separate policy methods. Do not place fee) Tj T* (calculations inside Patient or Doctor.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 65.70079 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (\177 Patient: store subsidy eligibility or, preferably, associate an eligibility policy/verified entitlement record.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 17 re
+f*
+Q
+
+
+endstream
+endobj
+32 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+33 0 obj
+<<
+/Contents 34 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 35 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+34 0 obj
+<<
+/Length 4470
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (CSA09 \226 Assignment 1 | Flarance filomina G | 192524347) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 9) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 763.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (\177 Doctor and QueueManager: no fundamental redesign is required; appointment availability and priority rules remain) Tj T* (unchanged.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 744.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (4. Extension and design defence) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 678.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 51 Tm /F1 9 Tf 12 TL (Retain the existing patient, doctor, appointment and queue model, and extend it with consultation mode and a billing) Tj T* (policy. This is safer than redesigning the whole system because the new requirements affect appointment delivery and) Tj T* (fee calculation, not the basic patient-doctor relationship. The prototype applies a 20% tele-consultation reduction and) Tj T* (then a 50% subsidy for eligible patients. These percentages are illustrative policy assumptions and must be confirmed by) Tj T* (the health centre.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 636.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 27 Tm /F1 9 Tf 12 TL (For a ) Tj /F5 9 Tf 12 TL (n) Tj /F1 9 Tf 12 TL (500 consultation, tele-consultation first gives ) Tj /F5 9 Tf 12 TL (n) Tj /F1 9 Tf 12 TL (400; a 50% subsidy then gives ) Tj /F5 9 Tf 12 TL (n) Tj /F1 9 Tf 12 TL (200. A real system should define) Tj T* (whether discounts are cumulative, whether subsidy is applied before or after other discounts, and how rounding is) Tj T* (handled. Tests T1 and T8 check the new fee rules; T2 and T6 protect existing slot behaviour.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 617.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (5. Limitations and possible improvements) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 587.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (\177 The prototype stores data in memory, so records disappear when the program closes. A database and backup process) Tj T* (are required.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 557.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (\177 Booking needs database transactions or locking to prevent concurrent double-booking across multiple application) Tj T* (instances.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 539.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (\177 Authentication, role-based access, privacy controls and secure handling of patient information are not implemented.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 521.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (\177 Real emergency triage should be determined by authorised clinical staff, not by a simple fixed score alone.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 503.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (\177 Fee percentages, tax rules, refunds, payment gateway integration and subsidy verification need formal policies.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 485.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (\177 Further improvements include audit logs, input forms, reports, automated unit tests and a graphical/web interface.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 460.7008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Conclusion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 382.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 63 Tm /F1 9 Tf 12 TL (The assignment applies Java fundamentals and object-oriented design to a community health-centre problem. Classes) Tj T* (represent patients, doctors, appointments and bills; arrays and collections store schedules and queues; control) Tj T* (statements implement allocation and priority decisions. Constructors, encapsulation and validation protect object state.) Tj T* (Inheritance and polymorphism support different patient categories, while abstract classes and interfaces define reusable) Tj T* (contracts. The proposed extension retains the stable core model and adds consultation mode and fee policies with) Tj T* (testable behaviour.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 352.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (Submission reminder: Add your own compiled program output, screenshots, test evidence and README.md to the) Tj T* (required GitHub repository. The GitHub link has intentionally been left out of this PDF as requested.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 17 re
+f*
+Q
+
+
+endstream
+endobj
+35 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 36
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000169 00000 n 
+0000000218 00000 n 
+0000000493 00000 n 
+0000007042 00000 n 
+0000007149 00000 n 
+0000007256 00000 n 
+0000007368 00000 n 
+0000007487 00000 n 
+0000007593 00000 n 
+0000007677 00000 n 
+0000007955 00000 n 
+0000014480 00000 n 
+0000014588 00000 n 
+0000014866 00000 n 
+0000018985 00000 n 
+0000019093 00000 n 
+0000019371 00000 n 
+0000024570 00000 n 
+0000024678 00000 n 
+0000024956 00000 n 
+0000029579 00000 n 
+0000029687 00000 n 
+0000029965 00000 n 
+0000034852 00000 n 
+0000034960 00000 n 
+0000035238 00000 n 
+0000040027 00000 n 
+0000040135 00000 n 
+0000040413 00000 n 
+0000047568 00000 n 
+0000047676 00000 n 
+0000047954 00000 n 
+0000052477 00000 n 
+trailer
+<<
+/Size 36
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+52585
+%%EOF
+3 1 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+ /AF [37 0 R] /Names << /EmbeddedFiles << /Names [(Content Credentials) 37 0 R] >> >> >>
+endobj
+36 0 obj
+<< /Length 24276 /Type /EmbeddedFile /Subtype /application#2Fc2pa >>
+stream
+  ^‘jumb   jumdc2pa  Ä  ™ 8õqc2pa   ^Æjumb   Gjumdc2ma  Ä  ™ 8õqurn:c2pa:5adee5e6-d705-4b6f-aa60-c4218bca3002   ûjumb   )jumdc2as  Ä  ™ 8õqc2pa.assertions   	πjumb   #jumd@À2ªäHùß*÷ÙCic2pa.icon    bfdb image/svg+xml   	wbidb<svg width="716" height="716" viewBox="0 0 716 716" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="black"/>
+</svg>
+  jumb   )jumdcbor  Ä  ™ 8õqc2pa.actions.v2    ﬂcbor¢gactionsÅ§factionlc2pa.createdqdigitalSourceTypexFhttp://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMediamsoftwareAgent¢dnameegpt-6gversionegpt-6dwhenx2026-12-28T06:35:32.101015ZrallActionsIncludedÙ   §jumb   (jumdcbor  Ä  ™ 8õqc2pa.hash.data    tcbor•jexclusionsÅ¢estart—dflength^‘dnamenjumbf manifestcalgfsha256dhashX |LC‰†Ø∞ˆÂÎ∞¬Ÿ$ßÓú®QêâÈnÅ!∫scpad@  âjumb   'jumdc2cl  Ä  ™ 8õqc2pa.claim.v2   Zcbor¶jinstanceIDx,xmp:iid:62a075a3-5a55-48e1-a919-73e89634f818tclaim_generator_info£dnamegChatGPTdicon¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„ÒkspecVersione2.2.0isignaturexMself#jumbf=/c2pa/urn:c2pa:5adee5e6-d705-4b6f-aa60-c4218bca3002/c2pa.signaturercreated_assertionsÉ¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„Ò¢curlx*self#jumbf=c2pa.assertions/c2pa.actions.v2dhashX M…|“ò“C…c0Ü\óÛdµqGw8XfCÏ<ˇ!^|˚`9¢curlx)self#jumbf=c2pa.assertions/c2pa.hash.datadhashX vô˚∫ìóbaârŒ&pSˇÁD´¯⁄ﬁÚKò„hdc:titleiimage.pdfcalgfsha256  P8jumb   (jumdc2cs  Ä  ™ 8õqc2pa.signature   Pcbor“ÑYË¢8$!ÇYà0ÇÑ0Çl†•¸ÈpåÚÄ1ÓDds0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0260422155105Z270423155104Z0G10	UUS10U
+OpenAI OpCo, LLC10UOpenAI Media Service0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ù∫jLMóÍÅâ∂—æ^XNr°ôﬂiq|Â!#”Å¢5úL£J<Ôn+øÊdÆ◊ÑKi$ZcœÍv
+ê≤e€|<ç·˛¡3wØ'ﬁ; :¥cáòÕMúø¥3D™T07F∏˝öyDsWU£c|›¨X/ÊzÆﬁ•ò√ìNHZ¯‡|§íK’l∫ ¬*»íæu‘îgµW™jöm00,◊Uaåj“S∂ x^ECûNí£ÄÒØ[—≤Î˛ãÔ∫◊7	ï´d-ô…áö¯ø.–ÁcÄñöy†7ì6£5…H…,òcÈDõ5¨πßSlúhs»
+9ÃIÛ £Çg0Çc0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0o+c0a09+0Ü-http://crt-c2pa.ssl.com/SSL.com-C2PA-I-R1.cer0$+0Ühttp://ocsp-c2pa.ssl.com0U 00
++ÉË^0)U%"0 ++$
++ÉË^0UÛùM‘Àùr¯F
+vG•hOt0Uˇ¿0	+ÉË^
++ÉË^
+03	+ÉË^&$019bc403-5cd7-7669-afe6-fdb17177d4280	*ÜHÜ˜ Ç Ç8óle°7 Ò˘Ìt∫’¶[5ıglœ+fi@Õı¸“rVﬂ ï(Í¯fﬁBC=¯x†h(â≠µÓ¸ı2“å∏_ÁlÄnÎ[|ó[0Á.B∏∆pö˛˛ 	¨5F’†åIEÄ√∫íU«Zùo“Îÿyõñ:ºDê44}ÙA•3ó/.lQR
+m=I∞À«ÜXÃ‹Óû.È∆9∏3\ ⁄Ó W3T.p(J%)Oí|.“˙›g.zËPx9Q∫É:⁄à~ê#êíıbXöÂ¬®sÜû≈ÿqÈÔ\d{ëÓ7/vòxVdÁoB—}íºÖjomdÖÿˇ"ñÌπÔ≤–\Ñ}h]5[K±≈iHyÊhé†ƒaò:L¯¿$yÂ¶h‡Ô˝÷ê÷.-AduV_ìî∂°úä<∂¿ËmÛ≈CÁv,h§ÚÊÀãàïË{*r$Å=!∆cm/%Ä£ô[™)•˝GÍ·˜kÂ˚[P&m+°Ç]1ı›b®|2‹L«•,r0PÄWìÇ‚ËÆ≥ßØY4ÆrÔ*ùÆx¨‚3ÏSµ…ô“(®*7°N´¸Ã~Xõ'mE·¥*úΩ0W°1. .…‚»T€°íOæ$5ò˛/i‹∏M„ﬁ/Ëlı¡ä‚”˛rw”®+‘WóÆáÿ æì∂âYS0ÇO0Ç7†'+c»ÃM-õÑQrlÙú^2QÆﬁ0	*ÜHÜ˜ 0O1&0$USSL.com C2PA RSA Root CA 202510U
+SSL Corporation10	UUS0251222181730Z301221181730Z0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç À:¥Õ∏úÀ)V∏yß¯kˆ˘ÿèr√¶ò≠*A⁄a.GRΩtQæ]ÏzÇ∂¿˚˙Ë'•ãË˛bÛ`Ò_H ssï‰NnÃNz5ﬁX·◊Ç‹“GCwõﬂHàyü£9§YN^‡NGóÚuB◊v=∂§"‹Ì∆o‘rFå÷Q«µ∑zÚì˘#'’ÄPuäp†hÈÁºÑ(|ú*Í)©¿/˛…vFU∞/cÍ}ûÙ∞D§@ﬁ@6\DäTkWHˇªo§’Íé¬◊|ÿºŒiø† MìE;ô.y“œûü)ªFŸxc0ñ3Qú^ìm˙Â4JXx≥)l]|∏uï<ôw!{ÿ¥JÎ⁄Õ«
+÷…¢ﬁÆó≥∂Qñ⁄íõ√≤ªPƒ˛∂§Lï]-íjObÂ‡*˜i†ú’πì ⁄—ª^O∆Ø˘)L–…ÏÎÛ≤qP{v'hë˘Pà∏w5ÿÕ°·◊”)ÁJ∆áTY$¬g≤m	5€∫Œ∏F•‡ã⁄·ßüjŒ`“ƒ˜¡ﬁsyU‡p¥ÔÍÃ«˛vâNf
+ià-Ì√F¢*‰å‘úWF-Xb’ ®˙~¯¬ŸajÀ5]†ì£≤e®/ÌÔòÁ¸~∫HÙ™°q¸ìØÍßNsài’B¿˘ÑíÖOÀT≥=:¯›)ey Cûñ∏áXñ!Ô—ë{ £Ç&0Ç"0Uˇ0ˇ 0Uˇ0)U%"0 ++$
++ÉË^0U9=G‹óèØà{MsÕÂÓ§•*0U 00
++ÉË^0U#0Ä¸*Ju:Ä˙ôcìsWÏæì∞}√{0x+l0j0$+0Ühttp://ocsp-c2pa.ssl.com0B+0Ü6http://crt-c2pa.ssl.com/SSL.com-C2PA-Root-2025-RSA.cer0	*ÜHÜ˜ Ç Œ6˙>Ôñ6-éØUfˇ{+ kVıÀ≠Ω*Å≠•¶–M£>ì‰ìi’‰å®nÊ7T‚%úÏef(<3=¢ö¢ªÕgdJÁæt!°n√´&ƒ;,⁄Uπ˝GN‡çxõ7Éƒt;≈GaÔmAr§€]CS…ñNÂ‡:ﬂ®›.—ØXó÷ÁÙ_r#<kœΩ9´åì®èßvY>·íı˜Ÿ˚Fb´nn‘àF†≥/*j_•N⁄¯‘¸ÃŸ£<©wE
+¡˘òπ9ÀÃ°q¿*Çq”‰ˆ%‚Q!m÷ﬂ‰SçoJ}é^¿∫’wy!ÅzŒÌ˜õé∂≤äBVùèkA*˛kúãÓ£(œ_ÛÈ–d÷Ó¬âKÎíœıØ¬'M∏ë°7%ôÊ˝Ä‹Ùº«7{æ¥-gX/Á√≥ãqÂDz0∂•≤u>[#~;”T¶:π«Ã3’j5zÅv/˛W⁄i¯>?ÔTèã{F√cû˙Ìƒ/pÑ+ˆVÇÙßÀ$◊l^${:Ω©X;i≥úè“ptˇãn&ª√´E«SñúGµ∆F´^ı¸àãh£5Â|jïeµ´Îπˇ∫∏‡õJG≤ŒÏ/â}ÓØúMƒ…Œı2=è˜&4˛"ãzÌ˘^^g_Q[€$V˚—Y°∑ﬁöf	∂—Ü.˙}~ïyõDf|6Öˆı£gsigTst2°itstTokensÅ°cvalYã0Çá	*ÜHÜ˜†Çx0Çt10	`ÜHe 0Åá*ÜHÜ˜	†xv0t
++Éø0010	`ÜHe  ¯¡WÚæ“Àï Ã4˛T±VÊú∑á‚G$%∑ÛeMcÅ˛ó%ª»¥?û“20261228063540.992304Z0Ä	 Åó‰Ö§m[$†Çf0Çˆ0Ç^†a€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ 0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0260408174626Z370709174626Z0u10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Leaf0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ Í ≈≠î˝˝'ü«xßa ˇ)a*˚°àÕ_®¢óùâ/ãë»º∞ñê=UÇ¡ñé6j≠âiËê€,D2É®
+ÕwÂ5ËÓ®d[˛∏‡éùÁ °(√5›ß7È"˜	Móö¥Ñs¿.|©PG(†¥i∞á)zY˛5B˘ŸiRJ 7ÚhÃÒ-∑Çñ KF\=§Ü∏KEf8¢NM' ï∫uÃNájüt√ $_ƒ~\Æ˛ÛïÌ ëﬂ<ıÜõ*^÷–›…˙»M√…ÑZI,‰8s`R∏LÓ∆Û∑∂ÿ›j©Œ ∫]÷ƒ\5dÚ#S?bée]p+‘…k	ÅERËWÌZF]⁄]vú%yhÉQ§òÑuëròUˇÿ„Cb±Ìig'Aº≈èÚj+ÉIË·-4ª9ØgΩ¥ï»≤ΩEgÕràî_UK,≠ØÌ•Ù$Øw>ÉädQèëå9ñK∞=Æ˙ô°>å=æ6°.ıcµ £x0v0Uˇ0 0Uˇ¿0U%ˇ0
++0U§'TÇ¢äÄ{=≈ÜÕ?pŸ¬ÉôQx0U#0ÄÚ∞«T=#CÖ‹ s–rÄ=∏®0	*ÜHÜ˜ ÇÅ  ˚$OA¿¿ºò≤2 ç ôH5OƒFV~ß>?∂•#˘*H>‡QùE@x¡ªÉNìP…õ'ñhﬂMŒÚˆ“y´ÔÍ¡⁄?ıòYÊpÕâÙÓGã™ÀÏˇå~·FÿëÊú∏‰4Fˇa“x¯}89„RÌ_fËs¿ r;‰®´éÜ*£7!˘;ﬂ{\TÿL«j*KœCt`Äs£…—wØá©˝µ±Ñjnøà*Œö°ö´¢ûÇH7≈cQó€R|og…iB’œı˚≠^ãê‚‡y<.Éjû•Ë%AèÖÌ‰¡†:ç˛ùRPÔáﬁ·dÕU˘! ﬂ∂)Ôü'n—∫4F´J"OÁbw›E#›a-¬1)èƒπ~y´¥W‘¡Ïœ·\{eI∞ÎM´§«'@N¶¥µèœ|√¥Cßv”^0cÓ®Æ5(td´Z5„[/:>N
+a÷0MCõˇN.∆!π>:, W0ujédK¢–	—◊†g&Amg¯pv∏%&V˘ë&'√KI0Ç~0Çf†ç ∆≈≈⁄∞ºÒNï•Íº0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174626Z21260409174626Z0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ âº‘π‚»°æaªﬁ<df~ßæúm”©0&<Ù‡k 9ﬂï4Ì©¢eH€7Ü2ÉéÃ
+J†¿Û4l†¿òÕ+ü•ÙÀ|Ÿ&ﬁ~…M¢Ôc[ëÊˆY®“˙N˘Ÿ8+ZÕ`ZòÅò®◊S∆„÷.H¨CW	ÈîÚG˘lEä`∑˜Æ/^¢5NÖ8Öiü4ù–MÿC=Õ4m¸cì¸”pªJËvËjNfI†Ì¸¯æÔö∑®w¨Ô∑8Ãπ‘*3ƒv÷@wÀ˛«]-@”ﬁã<¿÷@AôÀî?,} kR¸û P∑	GE·#U˙±OoTòïÙ}∫¯h·"z‹äëCã∂.C±b†æ $é.Ôø§—MË∏?1œ&=≈ PÍÚŸ$ dÌ’sû.px™ﬁV<˘‘Ä¢Ë≠Øˆ˚®£\Àh´D€0wÚƒ4tkUm∆á˚Ú2<ûqE˜ÏP˚˛÷1&ª–ƒMa‚B€Ø√+n_+Ê‚∞Ôç\DÕ¿s}è¢ÈΩmÇº%eÑ0iÌ £{0y0Uˇ0ˇ 0Uˇ0U%0
++0UÚ∞«T=#CÖ‹ s–rÄ=∏®0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç íÏ7\ﬁlÎd⁄Æ°	0rÆ‹rı;ºz=÷∆·/ˆÉ3}ËW@NLô™k‘ôŸã€k÷L¯ –Y3”°†8\#àD$˚á·ˆì'º°ÌL_g]ˇ5´1“Ï{‘@C7O¬Ñú∫d»∞¢~ö6¯·–Ç≥PC≤‡UΩÄî»YRNJtﬁ]«EXõ∑˙0™;‹Gº’.,π8c,yZ∑›U≠=BﬂàœÒh˛s ‘Z∑ﬁ$óë¿Ág˛‹¶
+Û•F≥QœçØ_„»∏@∆Ω„˘÷Kq–d]Âd¬K¿^w—=«[ûœ{˝îîÁKQ⁄˚dÙ´5îÒˆæ~+›≤ö=P›P√ñdém´sü(;w–óÌoEO±3._FÎÉ∂©aº◊ÇÆ¯Äo¬„i0Êm|:Dí+ò-Ø‹4¡æ•*HÁá»ﬁ8µ3 „ÑPpÒ≤KﬁçOˆë‹_Ö˙ÒÊ—◊ ßÓ¥üˆ!x)Å„pXwÜ§:KóÉFË⁄¬jv…©À!Eæe±†Ü.ÄºYKMõCm¥◊Ñ‡¸’»aêCéjù√Ò!<Ñ]˛;÷ÿ#9E_q˙2˝†ÄïDµO Â√t˝‚NárÜÙQáΩ‘µ+5lí§;kjù∫˝¿;úv¬’9I⁄„î>Pj◊L‚âaùÔÎœ≈√@npz80ÇÊ0ÇŒ†P;lâå$3,è˜Oé˚}ÇÏ0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174625Z21260409174625Z0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ˆíÈ“∫≠û·¨u®Vÿ™±≥jí_ñyıí∑-$¯ø¿Ø`æ¡öÕyö‹lö˛6ö¡ò§?‰,ù∫••Ps≥
+¬˘ÛƒI/xΩ“ÏºÁ?Ùõ—Ú†a¢,â% Q˘%ú“∆/ÙâƒA˛&”m5ÕÏª5`@®ÖQæˆÓêòÒ*ÿùzkjŸ.ŸcÛÂ\)≈Ü"¡ähÕÎ8û©Pñ[#C˚8ˇB|;:°Q/%…H‹1ˇPrÓ|°wÕoÅaÛ?ønË“±¶6‰k2˚˛w®^õ\››1êLéeˇÅÀAŒ(1S CŒHn}÷d≥)‰¥.:∑TZrVWÛ®j}ÔÊa›e»H	Iô2t
+¢Ã›ì S¨#ΩÇÖ ±ÔæÌ°w Ó:F3¢ûÏØÈ1f¥fo≤âì†~ï!ŒA¯^éÈÕπ¿’3]x––'1œP0rs⁄j¬¿ìœ≠‹dáˆ˚Nàvı>Ôˇí,ôw.ˆ‹ò∂ù	:˝Ù	«è_ZÈ~H	+µäÉÚ[<,Øë¢ùA∑Rh—ø∞¿⁄O`ΩÓ)™Ìáçq\(åçà£%cEÿ¸{aèlFT;\…∞ÇØÉ»±#?ü[Ó¢◊Tµ*SÆªÖ€¶˙óûÏÑârÛz@…∂ÖXG[Ò$a9¢Lﬁÿ∆®"Úûø[L,À £f0d0Uˇ0ˇ0Uˇ0UX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç X¯ÅëòÚla˛»Ü÷[Ñ¶÷æ∏¶]]IÀ∏°)Õ-ù∏X˘Ñâ=<¯o’j¥*¢UígÅô^µT˚öFÄ„Q S¿¡àWﬁÔÇU~„Ù}Î&¸Éˇ!®¡¨ﬁ€ì´Õ–0v:ìùŒ™g9.Ätﬂm~v/ÈÍPAã8=lÂ‡>Ó/€dT6^æbE∂—!¥Ä<åÎ⁄ú÷J©’Te[k—X~¿IáÎÎK_í;î◊öÜˆ°YŒG8¨√∞td—¿R;°±{(k·ió¯(;'ˇÆ§û˜eÀ†ÙÍπΩîŒD‚ò±
+HhÓU©!•`è˛ ÷}—{Ü úÛ®x–∆⁄@.»Å\b®*¡˚VÁyéØÏÂ€”p˛FÃc®dÒ<ÈØ•dº^øÖ-∞Œ„π”§◊RªpãÜù˚.ø
+ˆ“U+#B+C\Ï°Ça?œqÌ∞˜óÈ‰À¬<¸¨w∑∂‹ ¡LÈâ≤≤/√~ídúµÑﬁÃñ˝â∞KµC}“È≠Ü˝Ÿ-üΩ Ó¿¥GV#|HëNgâ {b¡…^UÒˆ∆Q#WoÔáæ Fyæî±» (ùïäà&UfRÔŸK∫®ZÈ¬,≠ü√\BÛ°ı'dyqå
+Zû˝π˘Eyp·jµ7ñéX˝EøT%åÉ=Ÿ&3#–Xw¶∏1Çh0Çd0Åì0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	`ÜHe †Ç%0	*ÜHÜ˜	1*ÜHÜ˜	0/	*ÜHÜ˜	1" E*©Å"ºÄÜöÜìµ?∏UF£U®◊`À_ÿßy0Å’*ÜHÜ˜	/1Å≈0Å¬0Åø0Åº ΩOπ≤êLÅ6gànÔA·m˛Ÿ"ùø[íJ–¢ƒ`F"z0Åó0§}0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ ÇÄ,∫¶éƒ•∞8`:∫ºi˛Nzk#1?CÔ—
+†*âqÉªÀd)áïó,AJëjfÍc+1ù'îVÉäﬂ£	ñŸ$#π⁄®ôPÙ±5F»wÑá’ı≠ØÎ#Ñ6óì≈"∏x;N≠´KH–¬«f–Q√Y]∂`†©J8*–_çùœNÄ‚ <$2fRhœ¡Ç608:…{Q|«ÂŒ4jí˛≈cÏÍ»`,Ö±V±•ºº5Ø(ŸÃπ∞º˛O∏‡Sm—ÀˆR âÅˇ‹mFü∂[⁄Í=Ωõt°Æ	RÙ.{hvgI≤)‘]eu˚Ö#/≤	´áÕÈC ÌJ¯SëÙ£ı9˘Ët}€≥ˆ§I?=K”£ˇ€Ω≠$'ﬁõ •πú=ïÎçâU≈ò\ ∫•3òQ<¶œˆNª"A:≈◊oqwÛÇ±ë$Ç∂ñwõÎ√ª©7≤∆»¶{™ùÎ 2L¢jZ?
+[÷nÂ√bö˝_∑fS»x˙h’6L«°C“erVals°hocspValsÅY◊0Ç”
+ †ÇÃ0Ç»	+0Çπ0Çµ0ÅÈ¢-“Ä3óç∂û¸∏5A“§:÷20261227170759Z0Åò0Åï0I0	+ ﬂÇ7S^Sÿ3±‡=$5ÒuÊ·
+9=G‹óèØà{MsÕÂÓ§•*•¸ÈpåÚÄ1ÓDdsÄ 20261227170759Z†20270103170758Z°"0 0	+020161229170759Z°#0!0	+0°´{fª‡®±x„πÙ˜ú0	*ÜHÜ˜ ÇÅ >Q£Qπ∂mÍBÛÖpr[Z2’2"©⁄ó.•yªãQ?¿î /¥‰6∆˙Â8 ±ﬁ©Ùèê}Ò∂û=P’C3mÈv≤R«„nÇ ø{—«áW;*ò·K|tf˚ºß4Qè7Ó}·ﬁÌ$ΩÂÕËy©åYl,éØ©Ñæ∑˙}d„›J|MhÇS˝å⁄ÚîOøô}¿øg,ÉèÂ¢{Å+–G~©)BCì‚–”ﬂ˜©!v‹$H∆±ÑIxœı$iiõêsÒ|Jh>ÓÄ€ÇTtW‹•±Ä¢‹°ò78U3jo◊âBÁßå”πè€cù≤I*»ÙÑj!7]C˜-Âe¸JØ˜»Ã·u'?[jÀomEuNoÖPóÜq¯ò≠N7ÀX’/wÌ*À˙ãŒå…c$–¢pˇ)KiBø±ó√∑_üÿ3åPÎX±S‘∂x|¡€Îe\ÿ˘Ófµèº[+†IÖ,k∆¬¬D¶)“ÍQ™•‡;zS!—QüÊZ7â†Ç10Ç-0Ç)0Ç†S!22y[<W3◊;]0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0261104111800Z271104111759Z0M10	UUS10U
+SSL Corp1+0)U"SSL.com C2PA ICA R1 OCSP Responder0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ ∫#è05p!"ﬁ-3•.h€ﬁXB´8;˛Õæ9÷åo¿ÆsXè•vÃqmÔL»/”†|lH)Aƒ§y«êæÖ∆ZztOÓ0[õ:í›ïCÊü¨›6çú ïàäÜ:Âœ£Jˆ8µíˆï[”rç`\F∞˘˘¥€,8’é  0QÂ¢ìã¯,êÒ{å’é`ÏHÏŒ£/≠¥àcgˇΩn*Ó´Dk–x•-y„˛£4 ‡îÚ/:jXf˚J◊›vù≤ﬁy‰™√à`6OqÂêÂZ/^•DïÒ§!fmSªÿv. ·‘a⁄™»¬∏ãL])[ÌVÉÈ;€≠}º!œX…‹<1pﬂqâä~æ>Ü^ﬁL›‹ÃÙÁÅ>Û»m˛ìrÆ‹Ú€Æ_√ q≤$Axﬂ?Q!¨Û≤<PÌ1ƒ≠(èÇf ø7#‹c÷|ËzÆgÌ∆π¯ã¨ÈîäXMπ)P—bXØ^ÜR ˚~åOC⁄Dípê~°øò„ £Åá0ÅÑ0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0	+0 0U%0
++	0U-“Ä3óç∂û¸∏5A“§:÷0UˇÄ0	*ÜHÜ˜ Ç √ú‹U‰qú/ﬁz˛Aõ‘9†e8§–J=‡≤¶#{v(iOíênaΩˆœËÅÏ
+ˆép˛‹Ÿ7∂g	ÆcÒ¸í∫A"ZDi…4’Æ)[ÿ3ó®bb'R˘;6ï"cf√e+‰rf;=A»sòßØ{òejæX˚æN “_˘ßæˆT8“÷˝F•'üê“–âjp^ºYìÄZM;Háº3°Ô@~ˆÛäµ[ﬁ~Æ$75â§!—VÔp§Ï€‘<@ºC«√%Bç˜˙?·;;Dﬁõ1Xá#‰Ë”K£àóKÿ¶©ø/´N‹˛Gs	n)M# ÈIlK0äOÌ„ﬁFGÎ |Î“âÇÜ˙‹ D†T†Û–+â∞ﬂZ∞8Y`Ú@JÕ_œ¨’†¨Ms√¶Ïø°a#ﬂ9ækﬂTÓ…ÑÏAvôa÷®ù“['©PäÈ_Ò¡ï1≈˙|bˇÏÓ—Z	]ò÷+Qôßmô{~&”}?üÈ’∑©‡ iß‡*»$bï0j/dê—Ò4£©u
+Ò*Óî|v$˚npÃ€…È§ñ>Qßá?}„îe`K}∑Ïß÷Ωòö¥™¸GËx«éTı≤À˝9ìª4%À‘≈∂OÆ•)äHaâ∑PàˆxQ‘®5Œ1v¿•∞ìüÙ≠?≠R¯Ÿ\ó∏ÌLª&cpadY&u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     ˆY k3˝@/øìBp¡¨ub~1¶;ä∂ùJ;ëË}ìhEI†∫√ÒiæH}çÃç¯Tà|Ù&%Âm˚bB`ú„@ôàlT-#{Eö≈ù:úãÍ1XVÆ.˛;KxáÍŸ";(¢!MáûË4¬;G◊åü√ΩÄ~Ñh+Ë5_Âx≠“ÛH733)"o~a "â‰Á‰ﬂ?ß(}UóZΩ∑é€G8NÃˆChØY˛"$B¬î=$ "ääRim¬_™r{ù\´‘ÀXWb¿gK÷∞Wsù∑ÉG›R’∑ˇòÛ $≥P;ú/kºÂît«¥
+endstream
+endobj
+37 0 obj
+<< /AFRelationship /C2PA_Manifest /Desc (Content Credentials) /F (Content Credentials) /EF << /F 36 0 R >> /Subtype (application/c2pa) /Type /Filespec /UF (Content Credentials) >>
+endobj
+xref
+3 1
+0000053384 00001 n 
+36 2
+0000053519 00000 n 
+0000077898 00000 n 
+trailer
+<< /Size 38 /Root 3 1 R /Prev 52585 >>
+startxref
+78094
+%%EOF
